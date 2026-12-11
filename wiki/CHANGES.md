@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-11
+
+- [2.9.0] Add some new icons
+
 ## 2026-11-28
 
 - [2.8.0] Add `control-fitbounds` widget
