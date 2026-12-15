@@ -59,7 +59,7 @@ async function modalMisc () {
               </c:fieldset>
             </c:grid-col>
           </c:grid-row>
-          <c:div flex="justify-content:end" margin="top-3">
+          <c:div flex="justify-content:end" margin="top:3">
             <c:btn color="primary" t:content="apply" @click="submit()"/>
           </c:div>
         </c:modal>

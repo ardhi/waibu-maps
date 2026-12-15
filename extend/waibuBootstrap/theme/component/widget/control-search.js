@@ -90,7 +90,7 @@ async function controlSearch () {
           }
           body.push('</c:tbody></c:table>')
           if (response.pages > 1) {
-            body.push('<c:div flex=justify-content:center margin=top-3><c:pagination>')
+            body.push('<c:div flex=justify-content:center margin=top:3><c:pagination>')
             const max = response.pages < 10 ? response.pages : 10
             for (let idx = 0; idx < max; idx++) {
               const pageNo = idx + 1
@@ -179,7 +179,7 @@ async function controlSearch () {
               </div>
               <c:btn x-show="feedCode !== 'latLng'" size="sm" color="link" t:content="clearHistory" @click="clearHistory()" />
             </c:div>
-            <c:div margin="top-3" class="result"><div></div></c:div>
+            <c:div margin="top:3" class="result"><div></div></c:div>
           </c:modal>
         </div>
       `)
